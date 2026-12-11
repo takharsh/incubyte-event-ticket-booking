@@ -4,6 +4,7 @@ import helmet from 'helmet';
 import { env } from './config/env';
 import { errorHandler } from './middleware/errorHandler';
 import authRoutes from './routes/authRoutes';
+import eventRoutes from './routes/eventRoutes';
 import { NotFoundError } from './utils/AppError';
 
 export const createApp = () => {
@@ -29,6 +30,7 @@ export const createApp = () => {
   });
 
   app.use('/api/auth', authRoutes);
+  app.use('/api/events', eventRoutes);
 
   app.use((_req, _res, next) => {
     next(new NotFoundError('API route not found', 'ROUTE_NOT_FOUND'));
