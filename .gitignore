@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+**/dist/
+**/build/
+
+# Environment variables
+.env
+.env.local
+.env.test
+.env.*.local
+**/.env
+**/.env.local
+**/.env.test
+
+# Logs & coverage
+logs/
+*.log
+npm-debug.log*
+coverage/
+**/coverage/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Prisma generated client artifacts (if custom output)
+*.db
+*.db-journal
+
+# Temporary files
+tmp/
+*.tsbuildinfo
